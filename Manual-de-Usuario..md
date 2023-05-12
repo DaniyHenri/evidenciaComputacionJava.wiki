@@ -1,0 +1,1 @@
+Para aprender a utilizar este programa hay que entender como funciona.
