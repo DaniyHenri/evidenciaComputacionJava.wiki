@@ -10,5 +10,3 @@ Tambien el programa sera capaz de buscar los datos de un Doctor y un Paciente, e
 Para validar que solo ciertas personas pueden realizar cambios, se va a contar con un proceso de seguridad el cual nos va a indicar que 
 ingresemos un usuario y contraseña.
 
-Manual de Usuario.
-Al ingresar al sistema podremos encontrarnos 
