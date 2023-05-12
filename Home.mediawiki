@@ -1,0 +1,15 @@
+
+Acerca de.
+
+El programa es un sistema de citas médicas, pensado en un hospital, a realizar tareas básicas. Por ejemplo, el sistema va a ser capaz de agregar doctores, pacientes y citas.
+
+Podemos relacionar una cita con un doctor y un paciente. Siempre y cuando estos hayan sido añadidos antes de realizar la cita.
+
+Tambien el programa sera capaz de buscar los datos de un Doctor y un Paciente, en el programa solo utilizamos pocos datos, pero se pueden agregar mas dependiendo de las necesidades que se necesiten.
+
+Para validar que solo ciertas personas pueden realizar cambios, se va a contar con un proceso de seguridad el cual nos va a indicar que i
+![Captura de Pantalla 2023-05-12 a la(s) 17 10 09](https://github.com/DaniyHenri/evidenciaComputacionJava/assets/125154030/214f993a-0974-4460-990b-3368c4501761)
+ngresemos un usuario y contraseña.
+
+Manual de Usuario.
+Al ingresar al sistema podremos encontrarnos 
